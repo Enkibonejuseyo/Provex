@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Provex · Findings</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="/"><span class="brand-mark">P</span><span>PROVEX<small>RESEARCH CONSOLE</small></span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav>
+        <a href="/" id="nav-home">Dashboard</a>
+        <a href="/targets" id="nav-targets">Targets</a>
+      </nav>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div><span class="eyebrow">LOCAL WORKSPACE</span><span class="top-separator">/</span><span id="breadcrumb">Dashboard</span></div>
+        <div class="top-actions">
+          <select id="languageSelect" aria-label="Language">
+            <option value="ko" lang="ko">한국어</option>
+            <option value="en" lang="en">English</option>
+          </select>
+          <button id="refresh" type="button">Refresh</button>
+        </div>
+      </header>
+      <main id="main">
+        <div id="notice" role="alert" hidden></div>
+        <div id="scan-progress" class="note" role="status" hidden></div>
+        <div id="content" aria-live="polite"><p class="loading">Loading results…</p></div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

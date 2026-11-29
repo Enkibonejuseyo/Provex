@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.provex.unifiedprobe"
+    android:versionCode="2"
+    android:versionName="1.1">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="29" />
+    <application
+        android:allowBackup="false"
+        android:debuggable="true"
+        android:hasCode="true"
+        android:label="Provex Agent"
+        android:usesCleartextTraffic="false">
+        <activity
+            android:name="com.provex.consumerprobe.LaunchActivity"
+            android:exported="true"
+            android:excludeFromRecents="true" />
+        <activity
+            android:name="com.provex.grantprobe.GrantActivity"
+            android:exported="true"
+            android:excludeFromRecents="true" />
+        <receiver android:name="com.provex.probe.ReadReceiver" android:exported="true" />
+        <receiver
+            android:name="com.provex.probe.QueryReceiver"
+            android:exported="true" />
+        <provider
+            android:name="com.provex.consumerprobe.ProbeProvider"
+            android:authorities="org.provex.unifiedprobe.consumer"
+            android:exported="true"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

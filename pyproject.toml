@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provex"
+version = "0.1.0"
+description = "모바일 버그헌팅 파이프라인 (수집·다운로드·설치·제거·CP정적분석)"
+requires-python = ">=3.10"
+dependencies = ["goopdl>=2.0.1", "gplay-scraper", "androguard==4.1.4", "sqlmap"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2"]
+
+[project.scripts]
+provex = "provex.cli:main"
+provex-sqli = "provex.exploit.sqli.sqli_scan_cli:main"
+provex-sqli-fuzz = "provex.exploit.sqli.sqli_fuzz_cli:main"
+provex-sqli-write = "provex.exploit.sqli.sqli_write_cli:main"
+provex-mcp = "provex.mcp_server:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["provex*"]
+exclude = ["provex.app_download.apks", "provex.app_download.apks.*", "provex.assets.agent", "provex.assets.agent.*"]
+
+[tool.setuptools.package-data]
+"provex.view" = ["assets/*"]
+provex = ["assets/provex-agent.apk", "assets/provex-agent.provenance.json",
+          "assets/banner_*"]

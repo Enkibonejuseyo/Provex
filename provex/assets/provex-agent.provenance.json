@@ -1,0 +1,34 @@
+{
+  "document_type": "provex.unified_probe_provenance",
+  "schema_version": 1,
+  "artifact": "provex-agent.apk",
+  "apk_sha256": "95f74a52ad593c62cf567b41404b0e98fcf1ef99bc60765df6c5a3b1fa599496",
+  "size_bytes": 24917,
+  "package_name": "org.provex.unifiedprobe",
+  "display_name": "Provex Agent",
+  "min_sdk": 26,
+  "target_sdk": 29,
+  "requested_permissions": [],
+  "components": [
+    "com.provex.consumerprobe.LaunchActivity",
+    "com.provex.grantprobe.GrantActivity",
+    "com.provex.probe.ReadReceiver",
+    "com.provex.probe.QueryReceiver",
+    "com.provex.consumerprobe.ProbeProvider"
+  ],
+  "source_sha256": {
+    "provex/assets/agent/AndroidManifest.xml": "517511c32d9608243b7f174e3b20ba97bda1998a5acb051487aa6619fe3c23c6",
+    "provex/assets/agent/build.sh": "940ac272b41245eb29d5a6b73059a61dbc9ffc6854cf18fd4a92de291f6e8263",
+    "provex/assets/agent/src/com/provex/probe/QueryReceiver.java": "d825696f4d5a995a6080759df7ae037c31f70b63e6619f5af600538d94d0ba92",
+    "provex/assets/agent/src/com/provex/probe/ReadReceiver.java": "9910d920c63f2b16fc9ac6b3adba92c50f2e2e9c6141c0c191870a4a427220d4",
+    "provex/assets/agent/src/com/provex/consumerprobe/LaunchActivity.java": "aa7a591f25f39676873f16c0000dfd0c15f29966dd86f29353178a8ea29825cc",
+    "provex/assets/agent/src/com/provex/consumerprobe/ProbeProvider.java": "c9603328b467d50fcd505d35cff71bc4c402c9cc681213849632547178a30aa0",
+    "provex/assets/agent/src/com/provex/grantprobe/GrantActivity.java": "44a327445d78def2f0068993275e1cccc41bd85d808192ffb7663875d3561d42"
+  },
+  "signer_certificate_sha256": "49bc0ccd4398ed84a381cb8d17f1026fa4426e3725fc227ffddb2a31c66b8d77",
+  "signature_schemes_verified": [
+    "v2",
+    "v3"
+  ],
+  "build_key_scope": "local persistent keystore; repeatable on this machine"
+}

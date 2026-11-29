@@ -1,0 +1,54 @@
+# 파이썬
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+dist/
+.integration/
+
+# 자격증명 — 절대 커밋 금지!
+.env
+.env.*
+!.env.example
+aas_credentials.txt
+output/webhook.txt
+
+# 런타임 결과물 (소스 아님)
+apks/
+*.csv
+packages.txt
+unparsed.txt
+targets.csv
+output/
+/tmp/
+exploit-report.json
+
+# Local validation data and APK inputs
+/provex/app_download/apks/*
+!/provex/app_download/apks/.gitkeep
+
+# SQLi local evidence and Android build artifacts
+.android-lab-local/
+.gradle/
+.gradle-user-home/
+.idea/
+local.properties
+*.apk
+!/provex/assets/*.apk
+*.aab
+*.jks
+*.keystore
+results/
+
+# Private run archives
+/docs/evidence/
+
+# Vulnerability disclosure & research materials — keep out of the public repo
+/findings/
+/poc/
+/docs/CVE_REPORT_*.md
+/docs/*_BATCH_TRIAGE.md
+/docs/*_RESULTS.md
+/docs/FUZZ_TOOL_VALIDATION.md
+*-disclosure.zip
