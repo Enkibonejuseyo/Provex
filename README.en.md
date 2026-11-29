@@ -93,3 +93,7 @@ Provex records local sends in `output/discord-alerts.sent`. Team members can com
 - [SQL injection checks](provex/exploit/sqli/README.md) (Korean)
 - [File path checks](provex/exploit/path_traversal/README.md) (Korean)
 - [MCP integration](provex/mcp_server/README.md) (Korean)
+
+## License
+
+This project is licensed under [GPL-3.0-only](LICENSE).
