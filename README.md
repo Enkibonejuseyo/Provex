@@ -94,6 +94,10 @@ Provex records local sends in `output/discord-alerts.sent`. Team members can com
 - [File path checks](provex/exploit/path_traversal/README.md) (Korean)
 - [MCP integration](provex/mcp_server/README.md) (Korean)
 
+## Reported CVEs
+
+- [CVE-2026-155810](https://www.cve.org/CVERecord?id=CVE-2026-155810) · Ghost Commander
+
 ## License
 
 This project is licensed under [GPL-3.0-only](LICENSE).

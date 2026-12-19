@@ -93,6 +93,10 @@ provex view
 - [파일 경로 검사](provex/exploit/path_traversal/README.md)
 - [MCP 연동](provex/mcp_server/README.md)
 
+## 제보한 CVE
+
+- [CVE-2026-155810](https://www.cve.org/CVERecord?id=CVE-2026-155810) · Ghost Commander
+
 ## 라이선스
 
 이 프로젝트는 [GPL-3.0-only](LICENSE)를 따릅니다.
