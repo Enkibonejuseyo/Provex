@@ -99,7 +99,8 @@ provex view
 
 ## 기여자
 
-- [@txxtuser](https://github.com/txxtuser)
-- 
-- 
-- 
+- 탁승현 (Seunghyeon Tak) [@txxtuser](https://github.com/txxtuser)
+- 김민규 (Gumin Kim) [@minnggyuu](https://github.com/minnggyuu)
+- 반승진 (Seungjin Ban) [@b4nd4l](https://github.com/b4nd4l)
+- PM: 조우빈 (Woobeen Cho) [@shable00](https://github.com/shable00)
+- 멘토: 김주원 (Joowon Kim) [@arrester](https://github.com/arrester)

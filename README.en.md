@@ -97,3 +97,11 @@ Provex records local sends in `output/discord-alerts.sent`. Team members can com
 ## License
 
 This project is licensed under [GPL-3.0-only](LICENSE).
+
+## Contributors
+
+- Seunghyeon Tak (탁승현) [@txxtuser](https://github.com/txxtuser)
+- Gumin Kim (김민규) [@minnggyuu](https://github.com/minnggyuu)
+- Seungjin Ban (반승진) [@b4nd4l](https://github.com/b4nd4l)
+- PM: Woobeen Cho (조우빈) [@shable00](https://github.com/shable00)
+- Mentor: Joowon Kim (김주원) [@arrester](https://github.com/arrester)
